@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/bootstrap.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="text-center text-uppercase text-primary">Gestion Contact</h1>
+
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-header">Ajout Contact</div>
+            <div class="card-body">
+              <form action="">
+                <input type="text" id="indice" hidden>
+                <div class="form-group">
+                  <label for="Prenom">Prenom</label>
+                  <input
+                    type="text"
+                    name="prenom"
+                    id="prenom"
+                    class="form-control"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="nom">Nom</label>
+                  <input type="text" name="nom" id="nom" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label for="telephone">Telephone</label>
+                  <input type="tel" name="tel" id="tel" class="form-control" />
+                </div>
+                <div class="mt-2">
+                  <button class="btn btn-success btn-sm " type="button" id="btn-add">Ajouter</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8">
+          <input type="text" id="recherche" class="form-control mb-2" placeholder="🔍Rechercher un contact...">
+          <table class="table table-bordered" >
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Prenom</th>
+                <th>Nom</th>
+                <th>Telephone</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="liste_contact">
+              
+            </tbody>
+          </table>
+<div class="d-flex justify-content-between align-items-center mt-2">
+    <button id="btn-precedent" class="btn btn-sm btn-secondary">⬅ Précédent</button>
+    <span id="info-page" class="text-muted">Page 1 / 1</span>
+    <button id="btn-suivant" class="btn btn-sm btn-secondary">Suivant ➡</button>
+</div>
+        </div>
+      </div>
+      </table>
+    </div>
+    <script src="scrip.js"></script>
+  </body>
+</html>
